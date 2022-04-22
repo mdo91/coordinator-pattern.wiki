@@ -5,3 +5,13 @@ _Welcome to the coordinator-pattern wiki!_
 
 
 <img src="https://raw.githubusercontent.com/mdo91/coordinator-pattern/main/Resources/coordinator%20pattern.png" width="450" alt="App Screenshot 1">
+
+
+coordinator pattern is a structural design pattern it can be implemented in order to organize the flow logic between view controllers. 
+
+It consists of the following components:
+
+1. **coordinator**: a protocol it defines all properties and methods that must be implemented by concrete coordinators, it has relationship properties, **children** and **router**. Moreover, it defines present and dismiss presentation methods. 
+
+2. **concrete coordinator**: a class that implements coordinator protocol, it **knows** in which order to display concrete view controllers and **how** to create them
+
