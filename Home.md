@@ -19,5 +19,13 @@ It consists of the following components:
 
 4. **concrete router**: it knows how to show or dismiss view controllers.However, it **does not know** which view controller to show or in which order the view controller that is being presented.Therefore, the **coordinator** tells the router which view controller to present next.
 
+5. **concrete view controllers**: the typical **UIViewController**, they does not know about other view controllers. However, they delegate to coordinator whenever a transition action needed to be preformed. 
+
+## When should we implement this pattern?
+
+- If we want to decouple view controllers from one another.
+- As a result, view controllers become much more reusable.
+- if we want to create a new flow within our app, just creating a new coordinator is needed.
+
  
 
