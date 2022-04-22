@@ -1,6 +1,6 @@
-Welcome to the coordinator-pattern wiki!
+_Welcome to the coordinator-pattern wiki!_
 
-The following figure illustrates the architecture of coordinator pattern:
+**The following figure illustrates the architecture of coordinator pattern:**
 
 
 
