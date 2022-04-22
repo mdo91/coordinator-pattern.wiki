@@ -15,3 +15,9 @@ It consists of the following components:
 
 2. **concrete coordinator**: a class that implements coordinator protocol, it **knows** in which order to display concrete view controllers and **how** to create them
 
+3. **router**: a protocol that it defines present and dismiss methods that concrete routers must implement in order to show or dismiss view controllers.
+
+4. **concrete router**: it knows how to show or dismiss view controllers.However, it **does not know** which view controller to show or in which order the view controller that is being presented.Therefore, the **coordinator** tells the router which view controller to present next.
+
+ 
+
